@@ -167,4 +167,3 @@ Untuk menjalankan testing pada FastAPI backend, gunakan `pytest`:
 cd backend
 pytest
 ```
-# CropChainFlutter
